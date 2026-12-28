@@ -4,6 +4,9 @@
 
 # 🏗️ Cultural-Syntax: Varlığın Evi Olarak İngilizce
 
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 </div>
 
 ---
